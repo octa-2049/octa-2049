@@ -1,3 +1,3 @@
-## Welcome
+## 👋 Welcome
 
-Hi there - I'm **octa-2049**. If you have any questions about any of my projects, you can reach out to me directly via the contact details provided. Thanks for stopping by.
+Hi there, I'm Charlie! If you have any questions about my projects, please get in touch via LinkedIn. Thanks for stopping by!
